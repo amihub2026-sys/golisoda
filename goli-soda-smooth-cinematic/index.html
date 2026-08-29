@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#020302" />
+  <title>Goli Soda — Cinematic Scroll Film</title>
+  <link rel="preload" href="assets/videos/goli-master.mp4" as="video" type="video/mp4" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="cinema" id="cinema">
+    <div class="stage">
+      <video id="film" class="film" muted playsinline preload="auto">
+        <source src="assets/videos/goli-master.mp4" type="video/mp4" />
+      </video>
+
+      <div class="grade"></div>
+      <div class="grain"></div>
+      <div class="vignette"></div>
+      <div class="letterbox top"></div>
+      <div class="letterbox bottom"></div>
+
+      <header class="hud hud-top">
+        <div class="brand">GOLI <span>SODA</span></div>
+        <div id="chapter" class="chapter">01 / THE ARRIVAL</div>
+      </header>
+
+      <div class="copy-layer">
+        <div class="copy cue" data-start="0.02" data-end="0.15">
+          <p class="eyebrow">THE ICON RETURNS</p>
+          <h1>POP THE<br><em>MOMENT.</em></h1>
+        </div>
+
+        <div class="copy cue compact" data-start="0.16" data-end="0.29">
+          <p class="eyebrow">ONE MARBLE</p>
+          <h2>ONE<br><em>LEGEND.</em></h2>
+        </div>
+
+        <div class="copy cue center orb-copy" data-start="0.29" data-end="0.37">
+          <p class="eyebrow">FEEL THE FIZZ</p>
+          <div class="orb">●</div>
+        </div>
+
+        <div class="copy cue right" data-start="0.37" data-end="0.53">
+          <p class="eyebrow">THE FIRST SIP</p>
+          <h2>TASTE THE<br><em>RUSH.</em></h2>
+        </div>
+
+        <div class="copy cue low" data-start="0.53" data-end="0.69">
+          <p class="eyebrow">COLD. SHARP. REAL.</p>
+          <h2>FEEL IT<br><em>GO DOWN.</em></h2>
+        </div>
+
+        <div class="copy cue right low" data-start="0.69" data-end="0.84">
+          <p class="eyebrow">THE HIT</p>
+          <h2>PURE<br><em>REFRESH.</em></h2>
+        </div>
+
+        <div class="copy cue final center" data-start="0.86" data-end="1.01">
+          <p class="eyebrow">GOLI SODA</p>
+          <h2>POP. SIP.<br><em>REPEAT.</em></h2>
+          <button id="replay" type="button">REPLAY EXPERIENCE</button>
+        </div>
+      </div>
+
+      <div class="hud hud-bottom">
+        <div id="scrollHint" class="scroll-hint"><span>SCROLL — THE FILM PLAYS WITH YOU</span><i></i></div>
+        <div id="timecode" class="timecode">00:00:00</div>
+      </div>
+
+      <div class="progress"><span id="progressBar"></span></div>
+      <div id="playState" class="play-state">SCROLL TO PLAY</div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
